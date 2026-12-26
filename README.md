@@ -2,6 +2,8 @@
 
 **AI for a curious life** · By [Limin Zheng](https://github.com/zhenglimindesign-ing) · 0.1.0 · Preview
 
+[Curious Life](https://github.com/zhenglimindesign-ing/curious-life) · **Curious Career** · [Get the Career plugin](dist/curious-career.zip) · [Setup](SETUP.md)
+
 ## When all your alerts look the same, what might you be missing?
 
 Search by what you want to do. Look for teams before a role opens. Check whether a promising opportunity slipped past your usual filters. Each method works on its own, including alongside alerts you already have.
@@ -13,6 +15,20 @@ Search by what you want to do. Look for teams before a role opens. Check whether
 **The review** flags a possible omission. Search by responsibility next time. Before calling it a miss, establish whether that job was open when the alert last ran.
 
 *Fictional example. [Try the audit](routines/search-audit.md) with no account connections or personal documents.*
+
+## Try it in an empty chat
+
+Copy this fictional example as one message. No job board access or installation needed.
+
+```text
+I want to own product decisions. My Monday alert only searched for Product Lead. On Friday I found a Product Owner posting with roadmap authority. Its opening date is unknown. I also saw the same posting on another site under the same job ID. A team I follow just announced a new customer but has no published vacancy.
+
+Audit this example once. How many distinct openings can I verify? Did the alert definitely miss one? What would you change in the next search? Use only these facts. Do not search, apply, contact anyone or set up alerts.
+```
+
+Look for one opening, one team worth watching and an unresolved question about Monday. Two listings with the same ID count once.
+
+For a real search, give [Open Roles](routines/role-scan.md) and [Team Scout](routines/team-scout.md) the same brief about work, location and constraints. Keep openings and teams separate. To test what the first pass missed, start [Search Audit](routines/search-audit.md) in a fresh context with just that brief. Compare with the earlier dated results only after the new search. You can also audit an alert you already use.
 
 ## Start with one method
 
