@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "curious-career",
+  "version": "0.1.0",
+  "description": "Check current openings, follow teams before a job appears and audit what a search may have missed.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Curious Career",
+        "shortDescription": "Find roles, watch teams and check gaps in a job search."
+      }
+    }
+  }
+}

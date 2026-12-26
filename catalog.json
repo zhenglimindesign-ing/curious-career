@@ -1,0 +1,29 @@
+[
+  {
+    "id": "search-audit",
+    "title": "Search Audit",
+    "question": "Which opportunities might my alerts miss?",
+    "ask": "What might my job alerts have missed this week?",
+    "example": "An alert searched for Product Lead. Today a Product Owner role with roadmap authority is open. Its opening date is unknown. Is this a confirmed miss?",
+    "answer": "Possible omission. Try searching by responsibility as well as title. To confirm a miss, establish when the role was live and what the earlier scan actually covered.",
+    "routine": true
+  },
+  {
+    "id": "role-scan",
+    "title": "Open Roles",
+    "question": "Which opening deserves a closer look?",
+    "ask": "What should I check before spending an hour on this application?",
+    "example": "I want product decision authority. A fictional Product Lead role lists only release coordination. Should I invest an hour?",
+    "answer": "The listing shows delivery responsibility. Before investing an hour, ask who decides which customer problems go on the roadmap.",
+    "routine": true
+  },
+  {
+    "id": "team-scout",
+    "title": "Team Scout",
+    "question": "Which teams should I watch before they hire?",
+    "ask": "Find teams worth following even before they hire.",
+    "example": "A fictional team just won a customer but shows no vacancy. Is this a job lead?",
+    "answer": "A customer win can justify watching the company. A role is still unverified. Look for a hiring announcement or a new posting that names the work.",
+    "routine": true
+  }
+]
