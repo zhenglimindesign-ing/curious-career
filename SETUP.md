@@ -16,10 +16,12 @@ The [combined ZIP](dist/curious-career.zip) contains a portable `plugin.json` at
 
 ```sh
 codex plugin marketplace add .
-codex plugin list --available --marketplace curious-career-collection
+codex plugin list --available --marketplace curious-career-collection --json
 codex plugin add curious-career@curious-career-collection
-codex plugin list --marketplace curious-career-collection
+codex plugin list --marketplace curious-career-collection --json
 ```
+
+These commands were checked with Codex CLI 0.172.0-alpha.2. The first list shows what is available. After installation, look for `"installed": true` and `"enabled": true` in the second list.
 
 Start a fresh conversation and explicitly choose the skill you want. Try this request with Search Audit.
 
